@@ -11,14 +11,7 @@
 
 My personal README of my account, including my best works, my roles, my skills, when did I start my profile, and more stuff!
 
-
-
-Google Safe Browsing has incorrectly flagged my website (userarham.github.io) as a phishing site. I'm investigating and have submitted a request for reassessment. Please don't mistake this automated warning for proof of malicious activity.
-
-
-
-Meanwhile, please don't unfollow me.
-
+**Great News**: My site is now safe.
 
 <h2 align="center">Information - How Much Stars and Followers I Have</h2>
 
