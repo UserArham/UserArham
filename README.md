@@ -34,7 +34,7 @@ I am **Arham**, the founding moderator of **iTech Code+**. I lead a community of
 | Category | Skills |
 | :--- | :--- |
 | **Languages** | HTML5, CSS3, JavaScript, Markdown, Python, Shell, TypeScript, and vibing |
-| **Tools** | GitHub Actions, Git, VS Code |
+| **Tools** | GitHub Actions, Git, VS Code, and app developing |
 | **Specialties** | System Architecture, Community Management, Documentation |
 
 ### 📈 My Usage
