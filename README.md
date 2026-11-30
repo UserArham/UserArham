@@ -11,11 +11,6 @@
 
 My personal README of my account, including my best works, my roles, my skills, when did I start my profile, and more stuff!
 
-**Great News**: My site is now safe.
-
-
-<img width="1237" height="352" alt="image" src="https://github.com/user-attachments/assets/6f6c02c2-a96f-4d4b-b541-82240f8dbf0c" />
-
 
 
 <h2 align="center">Information - How Much Stars and Followers I Have</h2>
