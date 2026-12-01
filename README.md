@@ -50,7 +50,7 @@ Well, most apparently, getting a free GitHub account is what I did on November 2
 
 ### My stats:
 
- ![UserArham's GitHub stats](https://github-readme-stats.vercel.app/api?username=UserArham&show_icons=true&theme=tokyonight&hide_border=true) <img height="192" src="https://streak-stats.demolab.com?user=UserArham&theme=tokyonight" alt="GitHub streak" />
+ <img height="192" src="https://streak-stats.demolab.com?user=UserArham&theme=tokyonight" alt="GitHub streak" />
 
 </p>
 <p align="center">
