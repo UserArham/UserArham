@@ -28,6 +28,7 @@ I am **Arham**, the founding moderator of **iTech Code+**. I lead a community of
 *   **System Architect**: Designing modular components for 3D Skyline Code systems.
 *   **Community Lead**: Managing moderator teams and collaboration workflows.
 *   **Fullstack Developer - Age 14**: Fullstack development at a young age of 14.
+*   **AI Agents and Software Developing**: Use AI, but code yourself also!
 
 ### 💻 Tech Stack & Skills
 
