@@ -17,6 +17,7 @@ My personal README of my account, including my best works, my roles, my skills, 
 
 **Information (SVG)**: <img src="https://img.shields.io/github/stars/UserArham"/> <img src="https://img.shields.io/github/followers/UserArham" /> 
 
+# [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=382c8f&width=435&lines=Hello.+I+am+UserArham+and+I+love+Git)](https://git.io/typing-svg)
 
 
 ## 🚀 About Me
