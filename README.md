@@ -15,7 +15,7 @@ My personal README of my account, including my best works, my roles, my skills, 
 
 ## 🚀 About Me
 
-I am **Arham**, the founding moderator of **iTech Code+**. I lead a community of 143 users (this will be updated) dedicated to building epic coding systems.
+I am **Arham**, the founding moderator of **iTech Code+**. I lead a community of 212 users (this will be updated) dedicated to building epic coding systems.
 
 ### 🛠️ Roles & Responsibilities
 *   **Founding Moderator**: Overseeing the development and community standards of iTech Code.
